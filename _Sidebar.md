@@ -1,0 +1,1 @@
+[Magento Marketplace](https://marketplace.magento.com/sy-avatar.html)
