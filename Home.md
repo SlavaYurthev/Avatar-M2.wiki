@@ -16,4 +16,4 @@ Magento 2.x version compatible
 
 ### Release
 
-* Current version 0.0.2
+* Current version 0.1.0
